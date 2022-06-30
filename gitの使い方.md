@@ -43,7 +43,7 @@ c. 今から管理ツールによって作業が異なる可能性がありま�
 
 　　Remotesの中で、作ったブランチを選んだ状態で右クリックして、 
 
-　　Checkout　origin/「ブランチ名」　を押す。 
+　　Checkout origin/「ブランチ名」　を押す。 
 
  
 ![image](https://user-images.githubusercontent.com/95622701/176483812-6046ae9b-8ae3-41b8-a08a-de71ddf5bcdc.png)
@@ -80,9 +80,9 @@ c. 今から管理ツールによって作業が異なる可能性がありま�
 
  
 
-ブランチでの作業が終わったときにFetchしてから情報をPuｓｈする。 
+ブランチでの作業が終わったときにFetchしてから情報をPushする。 
 
-必ずＰｕｓｈ先とロカルブランチは揃えているかどうか確認する！ 
+必ずPush先とロカルブランチは揃えているかどうか確認する！ 
 ![image](https://user-images.githubusercontent.com/95622701/176484257-4d8709d6-8605-48b3-a1ee-389279262184.png)
 
  
@@ -94,9 +94,9 @@ c. 今から管理ツールによって作業が異なる可能性がありま�
 
  
 
-自分のランチのところで「Compare＆pull request」を押す。 
+自分のブランチのところで「Compare＆pull request」を押す。 
 
-次の画面ではリクエスト名とコメントを書いて、「Ｃｒｅａｔｅ pull request」を押す。 
+次の画面ではリクエスト名とコメントを書いて、「Create pull request」を押す。 
 ![image](https://user-images.githubusercontent.com/95622701/176484509-22264a35-4644-4390-b463-0a69dca0f36f.png)
 
  
