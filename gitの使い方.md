@@ -95,6 +95,7 @@ c. 今から管理ツールによって作業が異なる可能性がありま�
  
 
 自分のブランチのところで「Compare＆pull request」を押す。 
+※自分のブランチをGitにPushする場合、プルリクが0件のみPushをOKとする。
 
 次の画面ではリクエスト名とコメントを書いて、「Create pull request」を押す。 
 ![image](https://user-images.githubusercontent.com/95622701/176484509-22264a35-4644-4390-b463-0a69dca0f36f.png)
@@ -149,3 +150,4 @@ c. 今から管理ツールによって作業が異なる可能性がありま�
 ・issueは立てた人がクローズする 
 
 ・issueのTagが”TODO”ならゲーム開発、”検証”なら検証し、Wikiに上げる
+
