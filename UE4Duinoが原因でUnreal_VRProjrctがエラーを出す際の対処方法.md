@@ -21,7 +21,10 @@
 ２．EPICGameLancherからエンジンのオプション設定を変更
 ![image](https://user-images.githubusercontent.com/95622701/187183231-7e9e6b36-3db6-4741-ad2f-cff20df0c17d.png)
 
-UnrealEngine＞ライブラリ＞自分の使っているエンジン＞起動ボタン逆
+UnrealEngine＞ライブラリ＞自分の使っているエンジン＞起動ボタンの右にある「▽ボタン」を押し、オプションを押す。
 
+３．オプション「デバッグに必要なエディタシンボル」にチェックを入れ、アップデートを行う。
 
+![image](https://user-images.githubusercontent.com/95622701/187185866-f434673c-fcfd-4b3a-8abb-2849e04f4182.png)
 
+４.完成
